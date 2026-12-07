@@ -14,13 +14,13 @@ Currently focused on Python, systems programming, and turning ideas into working
 
 ### `01` — What I'm working on
 
-🔴 **[Redis from Scratch](https://github.com/Lekkso/codecrafters-redis-python)**
+🔴 [**Redis from Scratch**](https://github.com/Lekkso/codecrafters-redis-python)
 
 Building a Redis-compatible server in Python, implementing networking, the RESP protocol, replication, transactions, and more.
 
-🐚 **[Shell from Scratch](https://github.com/Lekkso/codecrafters-shell-python)**
+🧠 [**Deep Learning Framework**](https://github.com/Lekkso/deep-learning-framework)
 
-A command-line shell implemented in Python, with support for commands, PATH resolution, and execution.
+Developing a deep learning framework from scratch in Python, exploring the mathematical foundations and fundamental concepts behind modern deep learning systems. Currently preparing for initial implementation.
 
 ### `02` — Tech stack
 
