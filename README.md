@@ -18,7 +18,7 @@ Currently focused on Python, systems programming, and turning ideas into working
 
 Building a Redis-compatible server in Python, implementing networking, the RESP protocol, replication, transactions, and more.
 
-🧠 [**Deep Learning Framework**](https://github.com/Lekkso/deep-learning-framework)
+🧠 [**Deep Learning Framework**]() - currently private
 
 Developing a deep learning framework from scratch in Python, exploring the mathematical foundations and fundamental concepts behind modern deep learning systems. Currently preparing for initial implementation.
 
